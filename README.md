@@ -143,21 +143,7 @@ public class Ganesh {
 
 </div>
 
----
-
-<!-- ═══════════════════════════════════════════════════════════════
-     9. TROPHY WALL
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Ganesh-xplorer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
+ ---
 
 <!-- ═══════════════════════════════════════════════════════════════
      10. WORK EXPERIENCE
